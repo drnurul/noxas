@@ -124,9 +124,9 @@ export const projectsData = [
     featured: false,
   },
   {
-    id: 'nocturne-creator-roster',
-    title: 'Nocturne Studio: Global Fragrance Creator Roster',
-    brand: 'NOCTURNE Parfumerie',
+    id: 'noct-creator-roster',
+    title: 'noct Studio: Global Fragrance Creator Roster',
+    brand: 'noct Parfumerie',
     category: 'Influencer Marketing / UGC',
     filterCategories: ['influencer', 'ugc', 'beauty'],
     type: 'Concept Campaign',
@@ -154,5 +154,5 @@ export const conceptBrands = [
   { name: 'VELOUR', niche: 'Modern Luxury Atelier', location: 'Milan & Tokyo' },
   { name: 'SOLIS', niche: 'Clean Living & Wellness', location: 'New York' },
   { name: 'KINETIC', niche: 'Engineered Motionwear', location: 'Berlin' },
-  { name: 'NOCTURNE', niche: 'Artisan Parfumerie', location: 'Grasse & Mumbai' },
+  { name: 'noct', niche: 'Artisan Parfumerie', location: 'Grasse & Mumbai' },
 ];
