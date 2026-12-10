@@ -1,27 +1,35 @@
-import HeroSection from '@/components/home/HeroSection';
-import BrandPositioning from '@/components/home/BrandPositioning';
-import BrandShowcase from '@/components/home/BrandShowcase';
-import ServicesSection from '@/components/home/ServicesSection';
-import FeaturedWork from '@/components/home/FeaturedWork';
-import ProcessSection from '@/components/home/ProcessSection';
-import IndustryFocus from '@/components/home/IndustryFocus';
-import CreatorRecruitment from '@/components/home/CreatorRecruitment';
-import InsightsSection from '@/components/home/InsightsSection';
-import FinalCta from '@/components/home/FinalCta';
+import HeroBand from '@/components/HeroBand';
+import ServicesSection from '@/components/ServicesSection';
+import PortfolioSection from '@/components/PortfolioSection';
+import AudienceSection from '@/components/AudienceSection';
+import RealProblemsSection from '@/components/RealProblemsSection';
+import WhyChooseNoxasSection from '@/components/WhyChooseNoxasSection';
+import ProcessSection from '@/components/ProcessSection';
+import TestimonialsSection from '@/components/TestimonialsSection';
+import ContactSection from '@/components/ContactSection';
+import Footer from '@/components/Footer';
 
 export default function HomePage() {
   return (
     <>
-      <HeroSection />
-      <BrandPositioning />
-      <BrandShowcase />
-      <ServicesSection />
-      <FeaturedWork />
-      <ProcessSection />
-      <IndustryFocus />
-      <CreatorRecruitment />
-      <InsightsSection />
-      <FinalCta />
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2.5 focus:rounded-full focus:bg-white focus:text-[#053D94] focus:font-hero-sans focus:text-sm focus:font-bold focus:shadow-xl"
+      >
+        Skip to main content
+      </a>
+      <main id="main-content">
+        <HeroBand />
+        <ServicesSection />
+        <PortfolioSection />
+        <AudienceSection />
+        <RealProblemsSection />
+        <WhyChooseNoxasSection />
+        <ProcessSection />
+        <TestimonialsSection />
+        <ContactSection />
+      </main>
+      <Footer />
     </>
   );
 }
