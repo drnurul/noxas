@@ -1,3 +1,5 @@
+import { whatsappUrl } from '@/data/contact';
+
 /**
  * Editable footer configuration for Noxas.
  * Update placeholder contact details, social profile URLs, newsletter endpoint,
@@ -40,11 +42,24 @@ export const footerConfig = {
     placeholderNote: 'Editable placeholder details',
   },
   socialLinks: [
-    { id: 'instagram', label: 'Instagram', url: null },
-    { id: 'linkedin', label: 'LinkedIn', url: null },
-    { id: 'facebook', label: 'Facebook', url: null },
-    { id: 'github', label: 'GitHub', url: null },
-    { id: 'dribbble', label: 'Dribbble', url: null },
+    {
+      id: 'instagram',
+      label: 'Instagram',
+      url: 'https://www.instagram.com/its.noxas/',
+      ariaLabel: 'Follow Noxas on Instagram',
+    },
+    {
+      id: 'linkedin',
+      label: 'LinkedIn',
+      url: 'https://www.linkedin.com/in/noxas-agency',
+      ariaLabel: 'Follow Noxas on LinkedIn',
+    },
+    {
+      id: 'whatsapp',
+      label: 'WhatsApp',
+      url: whatsappUrl,
+      ariaLabel: 'Chat with Noxas on WhatsApp',
+    },
   ],
   newsletter: {
     heading: 'STAY IN THE LOOP.',

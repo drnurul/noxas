@@ -57,6 +57,10 @@ const structuredData = {
       },
       slogan: siteConfig.tagline,
       description: siteConfig.description,
+      sameAs: [
+        'https://www.linkedin.com/in/noxas-agency',
+        'https://www.instagram.com/its.noxas/',
+      ],
       areaServed: [
         { '@type': 'Country', name: 'India' },
         { '@type': 'Place', name: 'Worldwide' },
