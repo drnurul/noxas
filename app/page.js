@@ -14,13 +14,13 @@ export const metadata = {
   title: siteConfig.title,
   description: siteConfig.description,
   alternates: {
-    canonical: '/',
+    canonical: `${siteConfig.url}/`,
   },
   openGraph: {
     type: 'website',
     locale: 'en_IN',
     alternateLocale: ['en_US'],
-    url: siteConfig.url,
+    url: `${siteConfig.url}/`,
     siteName: siteConfig.name,
     title: siteConfig.title,
     description: siteConfig.description,
@@ -48,7 +48,7 @@ const structuredData = {
       '@type': 'Organization',
       '@id': `${siteConfig.url}/#organization`,
       name: siteConfig.name,
-      url: siteConfig.url,
+      url: `${siteConfig.url}/`,
       logo: {
         '@type': 'ImageObject',
         url: `${siteConfig.url}/icon-512.png`,
@@ -65,7 +65,7 @@ const structuredData = {
     {
       '@type': 'WebSite',
       '@id': `${siteConfig.url}/#website`,
-      url: siteConfig.url,
+      url: `${siteConfig.url}/`,
       name: siteConfig.name,
       description: siteConfig.description,
       inLanguage: 'en',
@@ -74,7 +74,7 @@ const structuredData = {
     {
       '@type': 'WebPage',
       '@id': `${siteConfig.url}/#webpage`,
-      url: siteConfig.url,
+      url: `${siteConfig.url}/`,
       name: siteConfig.title,
       description: siteConfig.description,
       inLanguage: 'en',

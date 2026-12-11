@@ -616,14 +616,16 @@ export default function PortfolioSection() {
                     onClick={() => {
                       if (!isCenter && !isHidden) setActiveIndex(index);
                     }}
-                    className={`absolute w-[290px] sm:w-[350px] lg:w-[375px] xl:w-[405px] ${isHidden ? 'pointer-events-none' : isCenter ? 'cursor-default' : 'cursor-pointer'
-                      }`}
+                    className={`absolute w-[290px] sm:w-[350px] lg:w-[375px] xl:w-[405px] ${
+                      isHidden ? 'pointer-events-none' : isCenter ? 'cursor-default' : 'cursor-pointer'
+                    }`}
                   >
                     <div
-                      className={`rounded-2xl overflow-hidden bg-white transition-shadow duration-300 ${isCenter
+                      className={`rounded-2xl overflow-hidden bg-white transition-shadow duration-300 ${
+                        isCenter
                           ? 'ring-2 ring-white shadow-[0_32px_70px_-14px_rgba(3,23,64,0.58)]'
                           : 'ring-1 ring-white/40 shadow-[0_24px_50px_-14px_rgba(3,23,64,0.45)]'
-                        }`}
+                      }`}
                     >
                       {/* Realistic Browser Top Chrome */}
                       <div className="px-3.5 py-2.5 bg-[#F1F5F9] border-b border-slate-200 flex items-center justify-between gap-2">
@@ -684,8 +686,9 @@ export default function PortfolioSection() {
                     aria-selected={active}
                     aria-label={`View ${project.title}`}
                     onClick={() => setActiveIndex(index)}
-                    className={`h-2.5 rounded-full transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white ${active ? 'w-8 bg-white' : 'w-2.5 bg-white/40 hover:bg-white/70'
-                      }`}
+                    className={`h-2.5 rounded-full transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white ${
+                      active ? 'w-8 bg-white' : 'w-2.5 bg-white/40 hover:bg-white/70'
+                    }`}
                   />
                 );
               })}
