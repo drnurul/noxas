@@ -3,23 +3,37 @@ import { siteConfig } from '@/lib/site-config';
 
 export const metadata = {
   metadataBase: new URL(siteConfig.url),
-  title: siteConfig.title,
+  title: {
+    default: siteConfig.title,
+    template: `%s | ${siteConfig.name}`,
+  },
   description: siteConfig.description,
+  applicationName: siteConfig.name,
+  authors: [{ name: siteConfig.name, url: siteConfig.url }],
+  creator: siteConfig.name,
+  publisher: siteConfig.name,
   keywords: [
     'Noxas',
     'web development agency',
-    'custom web applications',
-    'UI/UX design',
-    'website redesign',
-    'Next.js agency',
-    'responsive web design',
+    'website development company',
+    'website design agency',
+    'custom web development',
+    'professional website design',
+    'responsive web development',
+    'custom website development services',
+    'UI/UX design services',
+    'business website development',
+    'React web development',
+    'e-commerce website development',
+    'Next.js agency India',
   ],
   alternates: {
     canonical: '/',
   },
   openGraph: {
     type: 'website',
-    locale: 'en_US',
+    locale: 'en_IN',
+    alternateLocale: ['en_US'],
     url: siteConfig.url,
     siteName: siteConfig.name,
     title: siteConfig.title,
@@ -29,7 +43,7 @@ export const metadata = {
         url: '/icon-512.png',
         width: 512,
         height: 512,
-        alt: 'Noxas — Web Development Agency',
+        alt: 'Noxas — Web Development & Website Design Agency',
       },
     ],
   },
@@ -42,6 +56,13 @@ export const metadata = {
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
   },
   icons: {
     icon: [
@@ -64,6 +85,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className="scroll-smooth">
       <head>
+        <link rel="preload" as="image" href="/images/hero-businessman.webp" type="image/webp" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link

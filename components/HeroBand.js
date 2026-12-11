@@ -159,7 +159,7 @@ function DemoModal({ open, onClose }) {
 
             <div className="mt-6 flex flex-wrap items-center justify-end gap-3">
               <a
-                href="#work"
+                href="#portfolio"
                 onClick={onClose}
                 className="px-5 py-2.5 rounded-full border border-white/35 text-white font-hero-sans text-sm font-semibold hover:bg-white/10 transition-colors"
               >
@@ -200,11 +200,12 @@ export default function HeroBand() {
                 className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-sm border border-white/25 font-hero-sans text-[11px] sm:text-xs font-semibold tracking-[0.2em] uppercase text-[#E0F5FF]"
               >
                 <span className="w-1.5 h-1.5 rounded-full bg-[#9EE2FF]" aria-hidden="true" />
-                Web Development &amp; Design Agency
+                Web Development &amp; Website Design Agency
               </motion.span>
 
               <motion.h1
-                {...fadeUp(0.14)}
+                initial={false}
+                animate={{ opacity: 1, y: 0 }}
                 className="mt-5 font-hero-display uppercase text-[48px] leading-[0.95] sm:text-[66px] lg:text-[70px] xl:text-[84px] lg:leading-[0.94] tracking-[0.02em] text-white drop-shadow-[0_6px_24px_rgba(4,42,107,0.28)]"
               >
                 BUILD YOUR{' '}
@@ -213,18 +214,18 @@ export default function HeroBand() {
               </motion.h1>
 
               <motion.p
-                {...fadeUp(0.22)}
+                {...fadeUp(0.16)}
                 className="mt-4 font-hero-sans text-lg sm:text-xl font-semibold text-white tracking-tight"
               >
                 Modern. Fast. Scalable.
               </motion.p>
 
               <motion.p
-                {...fadeUp(0.28)}
+                {...fadeUp(0.22)}
                 className="mt-2.5 font-hero-sans text-sm sm:text-base text-white/90 max-w-md leading-relaxed"
               >
-                We design and develop high-performance websites that help your business grow
-                online.
+                A creative web development agency in India building modern, responsive websites
+                and custom web applications that help businesses grow online.
               </motion.p>
 
               <motion.div

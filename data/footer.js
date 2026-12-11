@@ -8,7 +8,7 @@ export const footerConfig = {
     name: 'NOXAS',
     tagline: 'CODE. CREATE. GROW.',
     description:
-      'We build modern websites and digital experiences that help businesses stand out, connect with customers, and grow online.',
+      'We build modern, responsive websites, custom web applications, and e-commerce experiences that help businesses in India and worldwide stand out and grow online.',
     cta: {
       label: "LET'S BUILD SOMETHING",
       href: '#contact',

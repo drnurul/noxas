@@ -7,7 +7,8 @@ const services = [
   {
     number: '01',
     title: 'Website Development',
-    description: 'Fast, secure and scalable websites built for your business.',
+    description:
+      'Fast, responsive business website development and e-commerce website solutions built to perform.',
     icon: Code2,
     iconGradient: 'from-[#087BFF] to-[#25B8FF]',
     iconShadow: 'shadow-[0_14px_26px_-6px_rgba(8,123,255,0.45)]',
@@ -18,7 +19,8 @@ const services = [
   {
     number: '02',
     title: 'Web Application Development',
-    description: 'Powerful custom web applications designed around your needs.',
+    description:
+      'Custom web development and scalable React web applications engineered around your business goals.',
     icon: AppWindow,
     iconGradient: 'from-[#6344F5] to-[#8F7BFF]',
     iconShadow: 'shadow-[0_14px_26px_-6px_rgba(99,68,245,0.42)]',
@@ -29,7 +31,8 @@ const services = [
   {
     number: '03',
     title: 'UI/UX Design',
-    description: 'Beautiful, intuitive interfaces that turn visitors into customers.',
+    description:
+      'Professional website design and intuitive UI/UX design services that turn visitors into customers.',
     icon: Palette,
     iconGradient: 'from-[#FF5C39] to-[#FF9457]',
     iconShadow: 'shadow-[0_14px_26px_-6px_rgba(255,92,57,0.42)]',
@@ -40,7 +43,8 @@ const services = [
   {
     number: '04',
     title: 'Website Maintenance',
-    description: 'Reliable updates, security and ongoing technical support.',
+    description:
+      'Reliable updates, security monitoring, speed optimization, and ongoing technical support.',
     icon: CloudCog,
     iconGradient: 'from-[#0EA58A] to-[#2FD4B5]',
     iconShadow: 'shadow-[0_14px_26px_-6px_rgba(14,165,138,0.42)]',
@@ -55,6 +59,7 @@ export default function ServicesSection() {
     <MotionConfig reducedMotion="user">
       <section
         id="services"
+        aria-labelledby="services-heading"
         className="relative w-full bg-[#F7F4EA] py-20 sm:py-24 lg:py-28 overflow-hidden font-hero-sans"
       >
         {/* Subtle warm atmospheric accent for depth */}
@@ -77,22 +82,26 @@ export default function ServicesSection() {
                 — OUR SERVICES —
               </span>
 
-              <h2 className="mt-4 font-hero-display uppercase text-[44px] leading-[0.96] sm:text-[56px] xl:text-[64px] xl:leading-[0.95] tracking-[0.015em] text-[#09234D]">
+              <h2
+                id="services-heading"
+                className="mt-4 font-hero-display uppercase text-[44px] leading-[0.96] sm:text-[56px] xl:text-[64px] xl:leading-[0.95] tracking-[0.015em] text-[#09234D]"
+              >
                 END-TO-END{' '}
                 <span className="text-[#087BFF]">WEB DEVELOPMENT</span>{' '}
                 SOLUTIONS
               </h2>
 
               <p className="mt-5 font-hero-sans text-sm sm:text-base text-[#3E4E68] leading-relaxed max-w-md">
-                From concept to launch, we build powerful digital experiences that help
-                businesses grow, connect with customers, and succeed online.
+                From concept to launch, we deliver custom website development services, UI/UX
+                design, and e-commerce solutions that help businesses in India and worldwide
+                grow online.
               </p>
 
               <a
                 href="#portfolio"
                 className="group mt-8 inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-[#087BFF] text-white font-hero-sans text-sm sm:text-base font-semibold shadow-lg shadow-[#087BFF]/25 hover:bg-[#0566D6] hover:-translate-y-0.5 hover:shadow-xl hover:shadow-[#087BFF]/30 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#087BFF] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F7F4EA]"
               >
-                <span>Explore All Services</span>
+                <span>Explore Our Portfolio</span>
                 <ArrowRight
                   className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5"
                   aria-hidden="true"
@@ -149,7 +158,7 @@ export default function ServicesSection() {
                     <div className="mt-6 pt-3 border-t border-[#EFEAD9] flex items-center justify-end">
                       <a
                         href="#contact"
-                        aria-label={`Learn more about ${service.title}`}
+                        aria-label={`Request a quote for ${service.title}`}
                         className={`inline-flex items-center justify-center w-8 h-8 rounded-full border border-[#DCE2EC] bg-white text-[#09234D] transition-all duration-200 ${service.accentArrow}`}
                       >
                         <ArrowUpRight

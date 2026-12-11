@@ -52,19 +52,19 @@ const bottomSegments = [
 const portraits = [
   {
     src: '/images/audience-1.webp',
-    alt: 'Startup founder portrait',
+    alt: 'Startup founder partnering with Noxas for a new business website',
   },
   {
     src: '/images/audience-2.webp',
-    alt: 'Business owner portrait',
+    alt: 'Small business owner growing online leads with modern website design',
   },
   {
     src: '/images/audience-3.webp',
-    alt: 'Executive coach and consultant portrait',
+    alt: 'Executive coach and consultant building a professional digital presence',
   },
   {
     src: '/images/audience-4.webp',
-    alt: 'Established business executive portrait',
+    alt: 'Established enterprise leader scaling custom web applications',
   },
 ];
 
@@ -118,6 +118,7 @@ export default function AudienceSection() {
     <MotionConfig reducedMotion="user">
       <section
         id="audience"
+        aria-labelledby="audience-heading"
         className="relative w-full bg-[#F7F4EA] py-20 sm:py-24 lg:py-28 overflow-hidden font-hero-sans"
       >
         {/* Subtle warm-blue editorial glow */}
@@ -139,14 +140,17 @@ export default function AudienceSection() {
               WHO WE BUILD FOR
             </span>
 
-            <h2 className="mt-4 font-hero-display uppercase text-[42px] leading-[0.96] sm:text-[58px] lg:text-[68px] tracking-[0.02em] text-[#09234D]">
+            <h2
+              id="audience-heading"
+              className="mt-4 font-hero-display uppercase text-[42px] leading-[0.96] sm:text-[58px] lg:text-[68px] tracking-[0.02em] text-[#09234D]"
+            >
               DIFFERENT BUSINESSES.{' '}
               <span className="text-[#087BFF]">SAME DIGITAL CHALLENGE.</span>
             </h2>
 
             <p className="mt-4 font-hero-sans text-sm sm:text-base text-[#465773] max-w-xl leading-relaxed">
-              Every business deserves a powerful online presence. We build digital solutions
-              that help you grow.
+              Whether you are launching a startup in India or scaling globally, our website
+              development company builds digital solutions that help you grow.
             </p>
           </motion.div>
 

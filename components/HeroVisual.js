@@ -111,9 +111,9 @@ export default function HeroVisual() {
 
       {/* Main Focal Character Visual */}
       <motion.div
-        initial={{ opacity: 0, scale: 0.94, y: 22 }}
+        initial={{ opacity: 1, scale: 0.98, y: 8 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
-        transition={{ duration: 0.75, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
+        transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
         className="relative z-20 w-[94%] sm:w-[90%] lg:w-full h-full flex items-center justify-center"
       >
         <img
@@ -122,7 +122,7 @@ export default function HeroVisual() {
           height={1000}
           fetchPriority="high"
           decoding="async"
-          alt="Confident young businessman in a navy-blue suit and white sneakers leaping dynamically through a cloudy blue sky while holding a laptop"
+          alt="Entrepreneur holding a laptop, representing fast modern web development with Noxas"
           className="w-full h-full object-contain sm:object-cover object-center rounded-3xl drop-shadow-[0_26px_52px_rgba(4,42,107,0.45)]"
           style={{
             WebkitMaskImage:

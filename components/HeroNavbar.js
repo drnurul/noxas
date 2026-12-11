@@ -11,7 +11,7 @@ const navLinks = [
   { href: '#portfolio', id: 'portfolio', label: 'Portfolio' },
   { href: '#why-noxas', id: 'why-noxas', label: 'About' },
   { href: '#testimonials', id: 'testimonials', label: 'Testimonials' },
-  { href: '#process', id: 'process', label: 'Blog' },
+  { href: '#process', id: 'process', label: 'Process' },
   { href: '#contact', id: 'contact', label: 'Contact' },
 ];
 

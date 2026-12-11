@@ -136,6 +136,7 @@ export default function WhyChooseNoxasSection() {
     <MotionConfig reducedMotion="user">
       <section
         id="why-noxas"
+        aria-labelledby="why-noxas-heading"
         className="relative w-full bg-[#F7F4EA] py-20 sm:py-24 lg:py-28 overflow-hidden font-hero-sans"
       >
         {/* Subtle electric-blue editorial background glows */}
@@ -168,15 +169,19 @@ export default function WhyChooseNoxasSection() {
               WHY CHOOSE NOXAS?
             </p>
 
-            <h2 className="mt-3 font-hero-display uppercase text-[42px] leading-[0.96] sm:text-[58px] lg:text-[68px] tracking-[0.02em] text-[#09234D]">
+            <h2
+              id="why-noxas-heading"
+              className="mt-3 font-hero-display uppercase text-[42px] leading-[0.96] sm:text-[58px] lg:text-[68px] tracking-[0.02em] text-[#09234D]"
+            >
               WHY BUSINESSES CHOOSE{' '}
               <span className="text-[#087BFF]">NOXAS</span>{' '}
               TO GROW DIGITALLY.
             </h2>
 
             <p className="mt-4 font-hero-sans text-sm sm:text-base text-[#465773] max-w-2xl leading-relaxed">
-              We combine creative thinking, modern technology, and a growth-focused
-              approach to build digital experiences that help your business move forward.
+              As a full-service website design agency and React web development partner, we
+              combine creative thinking, modern technology, and performance engineering to help
+              businesses in India and globally move forward.
             </p>
 
             <div className="mt-6 inline-flex items-center gap-3">

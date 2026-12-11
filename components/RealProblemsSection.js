@@ -45,6 +45,7 @@ export default function RealProblemsSection() {
     <MotionConfig reducedMotion="user">
       <section
         id="work"
+        aria-labelledby="work-heading"
         className="relative w-full bg-gradient-to-b from-[#087BFF] via-[#0C8BF7] to-[#159FEF] py-20 sm:py-24 lg:py-28 overflow-hidden font-hero-sans text-white"
       >
         {/* Subtle luminous sky backdrop accents */}
@@ -70,7 +71,10 @@ export default function RealProblemsSection() {
               — THE NOXAS APPROACH —
             </span>
 
-            <h2 className="mt-4 font-hero-display uppercase text-[48px] leading-[0.94] sm:text-[66px] lg:text-[80px] tracking-[0.02em] text-white drop-shadow-[0_6px_24px_rgba(4,42,107,0.28)]">
+            <h2
+              id="work-heading"
+              className="mt-4 font-hero-display uppercase text-[48px] leading-[0.94] sm:text-[66px] lg:text-[80px] tracking-[0.02em] text-white drop-shadow-[0_6px_24px_rgba(4,42,107,0.28)]"
+            >
               REAL PROBLEMS.
               <br />
               <span className="text-[#9EE2FF]">REAL SOLUTIONS.</span>

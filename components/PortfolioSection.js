@@ -44,7 +44,7 @@ function EcommerceMockup() {
           height={450}
           loading="lazy"
           decoding="async"
-          alt="Luxury white and cobalt-blue sneakers on studio podium"
+          alt="E-commerce website design showcase featuring white and cobalt-blue sneakers on a studio podium"
           className="w-full h-full object-cover object-center"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#09234D]/80 via-[#09234D]/15 to-transparent" />
@@ -113,7 +113,7 @@ function CorporateMockup() {
           height={600}
           loading="lazy"
           decoding="async"
-          alt="Modern glass corporate skyscraper facade"
+          alt="Corporate business website design showcase featuring a modern glass skyscraper facade"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#061A3A]/90 via-[#061A3A]/55 to-transparent" />
@@ -240,7 +240,7 @@ function TravelMockup() {
           height={450}
           loading="lazy"
           decoding="async"
-          alt="Sunlit Amalfi Coast cliffside bay at golden hour"
+          alt="Travel booking website design showcase featuring the Amalfi Coast cliffside bay at golden hour"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#071F45]/85 via-[#071F45]/20 to-[#071F45]/35" />
@@ -514,6 +514,7 @@ export default function PortfolioSection() {
     <MotionConfig reducedMotion="user">
       <section
         id="portfolio"
+        aria-labelledby="portfolio-heading"
         className="relative w-full bg-gradient-to-b from-[#087BFF] via-[#0B8CF7] to-[#159FEF] py-20 sm:py-24 lg:py-28 overflow-hidden font-hero-sans text-white"
       >
         {/* Ambient radial highlights */}
@@ -539,7 +540,10 @@ export default function PortfolioSection() {
               — OUR PORTFOLIO —
             </span>
 
-            <h2 className="mt-4 font-hero-display uppercase text-[44px] leading-[0.96] sm:text-[60px] lg:text-[72px] tracking-[0.02em] text-white drop-shadow-[0_6px_24px_rgba(4,42,107,0.28)]">
+            <h2
+              id="portfolio-heading"
+              className="mt-4 font-hero-display uppercase text-[44px] leading-[0.96] sm:text-[60px] lg:text-[72px] tracking-[0.02em] text-white drop-shadow-[0_6px_24px_rgba(4,42,107,0.28)]"
+            >
               EXPLORE OUR LATEST PROJECTS
             </h2>
 
@@ -612,16 +616,14 @@ export default function PortfolioSection() {
                     onClick={() => {
                       if (!isCenter && !isHidden) setActiveIndex(index);
                     }}
-                    className={`absolute w-[290px] sm:w-[350px] lg:w-[375px] xl:w-[405px] ${
-                      isHidden ? 'pointer-events-none' : isCenter ? 'cursor-default' : 'cursor-pointer'
-                    }`}
+                    className={`absolute w-[290px] sm:w-[350px] lg:w-[375px] xl:w-[405px] ${isHidden ? 'pointer-events-none' : isCenter ? 'cursor-default' : 'cursor-pointer'
+                      }`}
                   >
                     <div
-                      className={`rounded-2xl overflow-hidden bg-white transition-shadow duration-300 ${
-                        isCenter
+                      className={`rounded-2xl overflow-hidden bg-white transition-shadow duration-300 ${isCenter
                           ? 'ring-2 ring-white shadow-[0_32px_70px_-14px_rgba(3,23,64,0.58)]'
                           : 'ring-1 ring-white/40 shadow-[0_24px_50px_-14px_rgba(3,23,64,0.45)]'
-                      }`}
+                        }`}
                     >
                       {/* Realistic Browser Top Chrome */}
                       <div className="px-3.5 py-2.5 bg-[#F1F5F9] border-b border-slate-200 flex items-center justify-between gap-2">
@@ -649,9 +651,9 @@ export default function PortfolioSection() {
                       {/* Project Name Footer */}
                       <div className="px-4 py-3 bg-[#062458] text-white flex items-center justify-between gap-3">
                         <div className="flex flex-col">
-                          <span className="font-hero-sans text-sm sm:text-[15px] font-bold tracking-tight text-white">
+                          <h3 className="font-hero-sans text-sm sm:text-[15px] font-bold tracking-tight text-white">
                             {project.title}
-                          </span>
+                          </h3>
                           <span className="font-hero-sans text-[11px] text-[#9EE2FF]">
                             {project.category}
                           </span>
@@ -682,9 +684,8 @@ export default function PortfolioSection() {
                     aria-selected={active}
                     aria-label={`View ${project.title}`}
                     onClick={() => setActiveIndex(index)}
-                    className={`h-2.5 rounded-full transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white ${
-                      active ? 'w-8 bg-white' : 'w-2.5 bg-white/40 hover:bg-white/70'
-                    }`}
+                    className={`h-2.5 rounded-full transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white ${active ? 'w-8 bg-white' : 'w-2.5 bg-white/40 hover:bg-white/70'
+                      }`}
                   />
                 );
               })}

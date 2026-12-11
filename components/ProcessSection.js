@@ -55,6 +55,7 @@ export default function ProcessSection() {
     <MotionConfig reducedMotion="user">
       <section
         id="process"
+        aria-labelledby="process-heading"
         className="relative w-full bg-gradient-to-br from-[#0662E8] via-[#087BFF] to-[#25B8FF] py-20 sm:py-24 lg:py-28 overflow-hidden font-hero-sans text-white"
       >
         {/* Atmospheric sky glows */}
@@ -88,7 +89,10 @@ export default function ProcessSection() {
                 OUR PROCESS
               </p>
 
-              <h2 className="mt-3 font-hero-display uppercase text-[44px] leading-[0.95] sm:text-[62px] lg:text-[74px] tracking-[0.02em] text-white drop-shadow-[0_6px_24px_rgba(4,42,107,0.28)]">
+              <h2
+                id="process-heading"
+                className="mt-3 font-hero-display uppercase text-[44px] leading-[0.95] sm:text-[62px] lg:text-[74px] tracking-[0.02em] text-white drop-shadow-[0_6px_24px_rgba(4,42,107,0.28)]"
+              >
                 A SIMPLE PROCESS.{' '}
                 <span className="text-[#9EE2FF]">POWERFUL RESULTS.</span>
               </h2>
