@@ -6,8 +6,10 @@ import RealProblemsSection from '@/components/RealProblemsSection';
 import WhyChooseNoxasSection from '@/components/WhyChooseNoxasSection';
 import ProcessSection from '@/components/ProcessSection';
 import TestimonialsSection from '@/components/TestimonialsSection';
+import BlogSection from '@/components/BlogSection';
 import ContactSection from '@/components/ContactSection';
 import Footer from '@/components/Footer';
+import { getLatestPosts } from '@/lib/blog/service';
 import { siteConfig } from '@/lib/site-config';
 
 export const metadata = {
@@ -155,7 +157,11 @@ const structuredData = {
   ],
 };
 
-export default function HomePage() {
+export const revalidate = 60;
+
+export default async function HomePage() {
+  const latestPosts = await getLatestPosts(3);
+
   return (
     <>
       <script
@@ -177,6 +183,7 @@ export default function HomePage() {
         <WhyChooseNoxasSection />
         <ProcessSection />
         <TestimonialsSection />
+        <BlogSection posts={latestPosts} />
         <ContactSection />
       </main>
       <Footer />

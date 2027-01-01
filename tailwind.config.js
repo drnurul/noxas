@@ -108,6 +108,8 @@ module.exports = {
         label: ['"Epilogue"', 'sans-serif'],
         'hero-display': ['"Anton"', '"Bebas Neue"', 'sans-serif'],
         'logo-display': ['"Bebas Neue"', '"Anton"', 'sans-serif'],
+        'bebas': ['"Bebas Neue"', 'sans-serif'],
+        'inter': ['"Inter"', 'sans-serif'],
         'hero-sans': ['"Poppins"', '"Inter"', 'sans-serif'],
       },
       fontSize: {

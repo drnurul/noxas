@@ -1,18 +1,21 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowRight, Menu, X } from 'lucide-react';
 import NoxasLogo from '@/components/NoxasLogo';
 
 const navLinks = [
-  { href: '#home', id: 'home', label: 'Home' },
-  { href: '#services', id: 'services', label: 'Services' },
-  { href: '#portfolio', id: 'portfolio', label: 'Portfolio' },
-  { href: '#why-noxas', id: 'why-noxas', label: 'About' },
-  { href: '#testimonials', id: 'testimonials', label: 'Testimonials' },
-  { href: '#process', id: 'process', label: 'Process' },
-  { href: '#contact', id: 'contact', label: 'Contact' },
+  { href: '/#home', id: 'home', label: 'Home' },
+  { href: '/#services', id: 'services', label: 'Services' },
+  { href: '/#portfolio', id: 'portfolio', label: 'Portfolio' },
+  { href: '/#why-noxas', id: 'why-noxas', label: 'About' },
+  { href: '/#testimonials', id: 'testimonials', label: 'Testimonials' },
+  { href: '/#process', id: 'process', label: 'Process' },
+  { href: '/blog', id: 'blog', label: 'Blog' },
+  { href: '/#contact', id: 'contact', label: 'Contact' },
 ];
 
 const observedSectionIds = [
@@ -25,10 +28,12 @@ const observedSectionIds = [
   'contact',
 ];
 
-export default function HeroNavbar() {
+export default function HeroNavbar({ alwaysSolid = false }) {
+  const pathname = usePathname();
+  const isBlogRoute = pathname?.startsWith('/blog');
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [activeId, setActiveId] = useState('home');
+  const [activeId, setActiveId] = useState(isBlogRoute ? 'blog' : 'home');
 
   useEffect(() => {
     const onScroll = () => {
@@ -59,6 +64,10 @@ export default function HeroNavbar() {
   }, [mobileOpen]);
 
   useEffect(() => {
+    if (isBlogRoute) {
+      setActiveId('blog');
+      return undefined;
+    }
     if (typeof IntersectionObserver === 'undefined') return undefined;
 
     const elements = observedSectionIds
@@ -84,38 +93,40 @@ export default function HeroNavbar() {
 
     elements.forEach((el) => observer.observe(el));
     return () => observer.disconnect();
-  }, []);
+  }, [isBlogRoute]);
+
+  const solidHeader = alwaysSolid || scrolled || mobileOpen;
 
   return (
     <header
       className={`fixed top-0 inset-x-0 z-40 transition-all duration-300 ${
-        scrolled || mobileOpen
-          ? 'bg-[#053B96]/92 backdrop-blur-lg border-b border-white/15 shadow-lg shadow-[#031A46]/25'
+        solidHeader
+          ? 'bg-[#053B96]/95 backdrop-blur-lg border-b border-white/15 shadow-lg shadow-[#031A46]/25'
           : 'bg-transparent border-b border-transparent'
       }`}
     >
       <div
         className={`max-w-7xl mx-auto px-6 lg:px-10 ${
-          scrolled ? 'py-3.5' : 'py-5'
+          solidHeader ? 'py-3.5' : 'py-5'
         } flex lg:grid lg:grid-cols-[1fr_auto_1fr] items-center justify-between gap-4 transition-all duration-300`}
       >
-        <a
-          href="#home"
+        <Link
+          href="/#home"
           onClick={() => setMobileOpen(false)}
           aria-label="Noxas — Code. Create. Grow."
           className="inline-flex items-center text-white justify-self-start focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white rounded-lg"
         >
           <NoxasLogo variant="onBlue" size="sm" />
-        </a>
+        </Link>
 
         <nav
           aria-label="Primary navigation"
-          className="hidden lg:flex items-center justify-center gap-5 xl:gap-7"
+          className="hidden lg:flex items-center justify-center gap-4 xl:gap-6"
         >
           {navLinks.map((link) => {
-            const isActive = activeId === link.id;
+            const isActive = isBlogRoute ? link.id === 'blog' : activeId === link.id;
             return (
-              <a
+              <Link
                 key={link.label}
                 href={link.href}
                 aria-current={isActive ? 'page' : undefined}
@@ -126,14 +137,14 @@ export default function HeroNavbar() {
                 }`}
               >
                 {link.label}
-              </a>
+              </Link>
             );
           })}
         </nav>
 
         <div className="flex items-center justify-self-end gap-3">
-          <a
-            href="#contact"
+          <Link
+            href="/#contact"
             className="group hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white text-[#053D94] font-hero-sans text-sm font-semibold shadow-lg shadow-[#042A6B]/25 hover:bg-[#EAF6FF] hover:-translate-y-0.5 transition-all duration-150 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
           >
             <span>Get a Quote</span>
@@ -141,7 +152,7 @@ export default function HeroNavbar() {
               className="w-4 h-4 transition-transform duration-150 group-hover:translate-x-0.5"
               aria-hidden="true"
             />
-          </a>
+          </Link>
 
           <button
             type="button"
@@ -168,9 +179,9 @@ export default function HeroNavbar() {
           >
             <nav aria-label="Mobile navigation" className="flex flex-col gap-1.5">
               {navLinks.map((link) => {
-                const isActive = activeId === link.id;
+                const isActive = isBlogRoute ? link.id === 'blog' : activeId === link.id;
                 return (
-                  <a
+                  <Link
                     key={link.label}
                     href={link.href}
                     onClick={() => setMobileOpen(false)}
@@ -181,17 +192,17 @@ export default function HeroNavbar() {
                     }`}
                   >
                     {link.label}
-                  </a>
+                  </Link>
                 );
               })}
-              <a
-                href="#contact"
+              <Link
+                href="/#contact"
                 onClick={() => setMobileOpen(false)}
                 className="mt-3 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-white text-[#053D94] font-hero-sans text-sm font-semibold"
               >
                 <span>Get a Quote</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
-              </a>
+              </Link>
             </nav>
           </motion.div>
         )}

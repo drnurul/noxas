@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import { MotionConfig, motion } from 'framer-motion';
 import {
   AlertCircle,
@@ -115,19 +116,19 @@ export default function Footer() {
           >
             {/* Left Main Brand Area */}
             <div className="lg:col-span-5 flex flex-col items-start">
-              <a
-                href="#home"
+              <Link
+                href="/#home"
                 aria-label="Noxas — Code. Create. Grow."
                 className="inline-flex items-center text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25B8FF] rounded-xl"
               >
                 <NoxasLogo variant="onDark" size="lg" />
-              </a>
+              </Link>
 
               <p className="mt-5 font-hero-sans text-sm sm:text-[15px] text-white/80 leading-relaxed max-w-md">
                 {footerConfig.brand.description}
               </p>
 
-              <a
+              <Link
                 href={footerConfig.brand.cta.href}
                 className="group mt-6 inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-gradient-to-r from-[#087BFF] to-[#25B8FF] text-white font-hero-sans text-sm font-bold tracking-wide shadow-lg shadow-[#087BFF]/30 hover:brightness-110 hover:-translate-y-0.5 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#03122E]"
               >
@@ -136,7 +137,7 @@ export default function Footer() {
                   className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5"
                   aria-hidden="true"
                 />
-              </a>
+              </Link>
 
               {/* Social Media Area */}
               <div className="mt-9 pt-7 border-t border-white/10 w-full max-w-md">
@@ -200,12 +201,12 @@ export default function Footer() {
                   <ul className="mt-1 space-y-2.5">
                     {footerConfig.exploreLinks.map((link) => (
                       <li key={link.label}>
-                        <a
+                        <Link
                           href={link.href}
                           className="inline-flex items-center gap-1.5 font-hero-sans text-sm text-white/80 hover:text-white hover:translate-x-0.5 transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25B8FF] rounded-sm"
                         >
                           {link.label}
-                        </a>
+                        </Link>
                       </li>
                     ))}
                   </ul>
@@ -219,12 +220,12 @@ export default function Footer() {
                   <ul className="mt-1 space-y-2.5">
                     {footerConfig.serviceLinks.map((link) => (
                       <li key={link.label}>
-                        <a
+                        <Link
                           href={link.href}
                           className="inline-flex items-center gap-1.5 font-hero-sans text-sm text-white/80 hover:text-white hover:translate-x-0.5 transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25B8FF] rounded-sm"
                         >
                           {link.label}
-                        </a>
+                        </Link>
                       </li>
                     ))}
                   </ul>
