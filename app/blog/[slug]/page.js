@@ -30,7 +30,8 @@ import { buildBlogPostingSchema, buildBreadcrumbSchema } from '@/lib/blog/seo';
 import { formatBlogDate } from '@/lib/blog/utils';
 import { siteConfig } from '@/lib/site-config';
 
-export const revalidate = 60;
+export const revalidate = 0;
+export const dynamicParams = true;
 
 export async function generateStaticParams() {
   const slugs = await getAllPostSlugs();

@@ -1,6 +1,10 @@
 {
-  "/admin/[[...tool]]/page": "app/admin/[[...tool]]/page.js",
-  "/blog/[slug]/page": "app/blog/[slug]/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/revalidate/route": "app/api/revalidate/route.js",
+  "/robots.txt/route": "app/robots.txt/route.js",
   "/blog/page": "app/blog/page.js",
-  "/page": "app/page.js"
+  "/admin/[[...tool]]/page": "app/admin/[[...tool]]/page.js",
+  "/sitemap.xml/route": "app/sitemap.xml/route.js",
+  "/page": "app/page.js",
+  "/blog/[slug]/page": "app/blog/[slug]/page.js"
 }

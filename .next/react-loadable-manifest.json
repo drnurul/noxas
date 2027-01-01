@@ -1,132 +1,138 @@
 {
   "node_modules/@sanity/client/dist/index.browser.js -> ./_chunks-es/stegaEncodeSourceMap.js": {
-    "id": "node_modules/@sanity/client/dist/index.browser.js -> ./_chunks-es/stegaEncodeSourceMap.js",
+    "id": 13139,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_sanity_client_dist__chunks-es_stegaEncodeSourceMap_js.js"
+      "static/chunks/3139.fa9e57061a6fc627.js"
     ]
   },
   "node_modules/@sanity/client/dist/index.browser.js -> @sanity/eventsource": {
-    "id": "node_modules/@sanity/client/dist/index.browser.js -> @sanity/eventsource",
+    "id": 99436,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_sanity_eventsource_browser_mjs.js"
+      "static/chunks/9436.bd07a5dbae0ee1a9.js"
     ]
   },
   "node_modules/@sanity/next-loader/dist/client-components/live-stream.js -> ../_chunks-es/SanityLiveStream.js": {
-    "id": "node_modules/@sanity/next-loader/dist/client-components/live-stream.js -> ../_chunks-es/SanityLiveStream.js",
+    "id": 35133,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_sanity_next-loader_dist__chunks-es_SanityLiveStream_js.js"
+      "static/chunks/5133.b75f1e2331e49483.js"
     ]
   },
   "node_modules/@sanity/next-loader/dist/client-components/live.js -> ../_chunks-es/PresentationComlink.js": {
-    "id": "node_modules/@sanity/next-loader/dist/client-components/live.js -> ../_chunks-es/PresentationComlink.js",
+    "id": 11803,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_sanity_next-loader_dist__chunks-es_PresentationComlink_js.js"
+      "static/chunks/1803.172dbdcf3c427dad.js"
     ]
   },
   "node_modules/@sanity/next-loader/dist/client-components/live.js -> ../_chunks-es/RefreshOnFocus.js": {
-    "id": "node_modules/@sanity/next-loader/dist/client-components/live.js -> ../_chunks-es/RefreshOnFocus.js",
+    "id": 21313,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_sanity_next-loader_dist__chunks-es_RefreshOnFocus_js.js"
+      "static/chunks/1313.c99770e1316dd43f.js"
     ]
   },
   "node_modules/@sanity/next-loader/dist/client-components/live.js -> ../_chunks-es/RefreshOnMount.js": {
-    "id": "node_modules/@sanity/next-loader/dist/client-components/live.js -> ../_chunks-es/RefreshOnMount.js",
+    "id": 98122,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_sanity_next-loader_dist__chunks-es_RefreshOnMount_js.js"
+      "static/chunks/8122.24b49bcd586352b8.js"
     ]
   },
   "node_modules/@sanity/next-loader/dist/client-components/live.js -> ../_chunks-es/RefreshOnReconnect.js": {
-    "id": "node_modules/@sanity/next-loader/dist/client-components/live.js -> ../_chunks-es/RefreshOnReconnect.js",
+    "id": 10153,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_sanity_next-loader_dist__chunks-es_RefreshOnReconnect_js.js"
+      "static/chunks/153.39a5f557d3b272f8.js"
     ]
   },
   "node_modules/@sanity/ui/dist/_chunks-es/_visual-editing.mjs -> ./refractor.mjs": {
-    "id": "node_modules/@sanity/ui/dist/_chunks-es/_visual-editing.mjs -> ./refractor.mjs",
+    "id": 80083,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_sanity_ui_dist__chunks-es_refractor_mjs.js"
+      "static/chunks/1545-aa12e14885d3759b.js",
+      "static/chunks/83.c23f8ced4ce64432.js"
     ]
   },
   "node_modules/next-sanity/dist/studio/client-component.js -> ../_chunks-es/NextStudio.js": {
-    "id": "node_modules/next-sanity/dist/studio/client-component.js -> ../_chunks-es/NextStudio.js",
+    "id": 34398,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_next-sanity_dist__chunks-es_NextStudio_js.js"
+      "static/chunks/4398.20f84bfd5fdaa2cd.js"
     ]
   },
   "node_modules/next-sanity/dist/visual-editing/client-component.js -> ../_chunks-es/VisualEditing.js": {
-    "id": "node_modules/next-sanity/dist/visual-editing/client-component.js -> ../_chunks-es/VisualEditing.js",
+    "id": 27883,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_next-sanity_dist__chunks-es_VisualEditing_js.js"
+      "static/chunks/c0e7568e-c54358e7bccaf247.js",
+      "static/chunks/3204862b-c790bc302c8552eb.js",
+      "static/chunks/06f0e697.534cf6b988e0ff22.js",
+      "static/chunks/588-87a991d9e18e0c13.js",
+      "static/chunks/7883.d9ec51c8ab0d6819.js"
     ]
   },
   "node_modules/sanity/lib/_chunks-es/StructureToolProvider.mjs -> ./resources6.mjs": {
-    "id": "node_modules/sanity/lib/_chunks-es/StructureToolProvider.mjs -> ./resources6.mjs",
+    "id": 5805,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_sanity_lib__chunks-es_resources6_mjs.js"
+      "static/chunks/5805.378875bdbf5c2848.js"
     ]
   },
   "node_modules/sanity/lib/_chunks-es/index3.mjs -> ./index.mjs": {
-    "id": "node_modules/sanity/lib/_chunks-es/index3.mjs -> ./index.mjs",
+    "id": 40496,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_sanity_lib__chunks-es_index_mjs.js"
+      "static/chunks/496.9279d24c37c18eb4.js"
     ]
   },
   "node_modules/sanity/lib/_chunks-es/index3.mjs -> ./index2.mjs": {
-    "id": "node_modules/sanity/lib/_chunks-es/index3.mjs -> ./index2.mjs",
+    "id": 36790,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_sanity_lib__chunks-es_index2_mjs.js"
+      "static/chunks/6790.f74d6b7bb843ef21.js"
     ]
   },
   "node_modules/sanity/lib/_chunks-es/index3.mjs -> ./pane.mjs": {
-    "id": "node_modules/sanity/lib/_chunks-es/index3.mjs -> ./pane.mjs",
+    "id": 7347,
     "files": []
   },
   "node_modules/sanity/lib/_chunks-es/pane.mjs -> ./index3.mjs": {
-    "id": "node_modules/sanity/lib/_chunks-es/pane.mjs -> ./index3.mjs",
+    "id": 59845,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_sanity_lib__chunks-es_index3_mjs.js"
+      "static/chunks/9845.fa1d4a0068ea72d6.js"
     ]
   },
   "node_modules/sanity/lib/index.mjs -> ./_chunks-es/VideoPlayer.mjs": {
-    "id": "node_modules/sanity/lib/index.mjs -> ./_chunks-es/VideoPlayer.mjs",
+    "id": 16944,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_sanity_lib__chunks-es_VideoPlayer_mjs.js"
+      "static/chunks/a4634e51.490100fce61f7e58.js",
+      "static/chunks/6944.375b4f281e509d66.js"
     ]
   },
   "node_modules/sanity/lib/index.mjs -> ./_chunks-es/ViteDevServerStopped.mjs": {
-    "id": "node_modules/sanity/lib/index.mjs -> ./_chunks-es/ViteDevServerStopped.mjs",
+    "id": 84857,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_sanity_lib__chunks-es_ViteDevServerStopped_mjs.js"
+      "static/chunks/4857.763ab91c6732165b.js"
     ]
   },
   "node_modules/sanity/lib/index.mjs -> ./_chunks-es/resources.mjs": {
-    "id": "node_modules/sanity/lib/index.mjs -> ./_chunks-es/resources.mjs",
+    "id": 53370,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_sanity_lib__chunks-es_resources_mjs.js"
+      "static/chunks/3370.f58f13ea286ca449.js"
     ]
   },
   "node_modules/sanity/lib/index.mjs -> ./_chunks-es/resources2.mjs": {
-    "id": "node_modules/sanity/lib/index.mjs -> ./_chunks-es/resources2.mjs",
+    "id": 5508,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_sanity_lib__chunks-es_resources2_mjs.js"
+      "static/chunks/5508.98f3c25a1f1c19e9.js"
     ]
   },
   "node_modules/sanity/lib/index.mjs -> ./_chunks-es/resources3.mjs": {
-    "id": "node_modules/sanity/lib/index.mjs -> ./_chunks-es/resources3.mjs",
+    "id": 60238,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_sanity_lib__chunks-es_resources3_mjs.js"
+      "static/chunks/238.53d23ae414a6efb2.js"
     ]
   },
   "node_modules/sanity/lib/index.mjs -> ./_chunks-es/resources4.mjs": {
-    "id": "node_modules/sanity/lib/index.mjs -> ./_chunks-es/resources4.mjs",
+    "id": 86640,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_sanity_lib__chunks-es_resources4_mjs.js"
+      "static/chunks/6640.9fea28993367468c.js"
     ]
   },
   "node_modules/sanity/lib/index.mjs -> ./_chunks-es/resources5.mjs": {
-    "id": "node_modules/sanity/lib/index.mjs -> ./_chunks-es/resources5.mjs",
+    "id": 9849,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_sanity_lib__chunks-es_resources5_mjs.js"
+      "static/chunks/9849.10b2a5194d1c0d89.js"
     ]
   }
 }

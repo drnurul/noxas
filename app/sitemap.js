@@ -1,7 +1,7 @@
 import { getAllPostSlugs } from '@/lib/blog/service';
 import { siteConfig } from '@/lib/site-config';
 
-export const revalidate = 60;
+export const revalidate = 0;
 
 export default async function sitemap() {
   const posts = await getAllPostSlugs();
