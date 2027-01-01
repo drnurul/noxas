@@ -190,6 +190,26 @@ function mdxToPortableText(mdxBody) {
 const blogDir = path.join(process.cwd(), 'content', 'blog');
 const files = fs.readdirSync(blogDir).filter((f) => /\.mdx?$/i.test(f));
 
+const standardCategories = [
+  'Artificial Intelligence',
+  'AI Tools',
+  'Technology',
+  'Development',
+  'Startups',
+  'SaaS',
+  'Innovation',
+];
+
+for (const catName of standardCategories) {
+  const catSlug = slugify(catName);
+  await client.createOrReplace({
+    _id: `category-${catSlug}`,
+    _type: 'category',
+    title: catName,
+    slug: { _type: 'slug', current: catSlug },
+  });
+}
+
 for (const file of files) {
   const raw = fs.readFileSync(path.join(blogDir, file), 'utf8');
   const { data, content } = matter(raw);
